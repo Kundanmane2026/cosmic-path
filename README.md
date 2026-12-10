@@ -43,3 +43,7 @@ npm run build   # make the finished site in dist/
 Astronomy Engine (MIT licence). Place names from GeoNames (CC BY 4.0). Fonts: Cormorant Garamond, Manrope, Noto Sans Symbols and Tiro Devanagari Hindi (SIL Open Font Licence).
 
 Cosmic Path is for learning and reflection. It is not medical, legal or financial advice.
+
+## The GitHub Pages copy
+
+The `gh-pages` branch holds the finished site, which GitHub shows at https://kundanmane2026.github.io/cosmic-path/. It does not update by itself: run `npm run build:pages` and push the contents of `dist/` to that branch.
