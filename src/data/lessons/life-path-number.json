@@ -1,0 +1,16 @@
+{
+  "slug": "life-path-number",
+  "module": "numerology",
+  "level": 1,
+  "order": 3.0,
+  "minutes": 12,
+  "title_en": "Your Life Path Number",
+  "title_hi": "आपका जीवन पथ अंक",
+  "title_mr": "तुमचा जीवन मार्ग अंक",
+  "summary_en": "Add, reduce, read: the simplest number in numerology, done properly.",
+  "summary_hi": "जोड़ें, घटाएँ, पढ़ें: अंकशास्त्र की सबसे सरल संख्या, सही तरीके से।",
+  "summary_mr": "बेरीज करा, कमी करा, वाचा: अंकशास्त्रातील सर्वात सोपा अंक, योग्य पद्धतीने.",
+  "content_en": "## The method\n\nTake the full date of birth and add every digit, then reduce the total to a single digit by adding its digits together. Keep adding until one digit remains — unless you reach **11, 22 or 33**, which are master numbers and stay as they are.\n\nExample: 14 March 1992 → 1+4+0+3+1+9+9+2 = 29 → 2+9 = **11**.\n\n## Reading the number\n\nThe life path describes the road, not the destination. A **7** is here to study and question; a **4** is here to build something that lasts; an **11** carries intuition that has to be learned to hold.\n\nTwo rules beginners often break:\n\n- Never reduce 11, 22 or 33 further.\n- Read the number as a theme, not a verdict. Every path has a difficult side.\n\n**Try this:** calculate your own life path, write the theme in one sentence, then write the shadow side in one sentence. Both are true.",
+  "content_hi": "## विधि\n\nजन्म तिथि के सभी अंक जोड़ें, फिर कुल को एक अंक तक घटाएँ। जब तक एक अंक न बचे — सिवाय **11, 22 या 33** के, जो मास्टर नंबर हैं और वैसे ही रहते हैं।\n\nउदाहरण: 14 मार्च 1992 → 1+4+0+3+1+9+9+2 = 29 → 2+9 = **11**।\n\n## अंक पढ़ना\n\nजीवन पथ रास्ता बताता है, मंज़िल नहीं। **7** अध्ययन और प्रश्न के लिए आया है; **4** टिकाऊ चीज़ बनाने के लिए; **11** के पास अंतर्ज्ञान है जिसे सँभालना सीखना होता है।\n\n- 11, 22, 33 को और न घटाएँ।\n- अंक को विषय मानें, फैसला नहीं। हर मार्ग का कठिन पक्ष होता है।\n\n**यह करें:** अपना जीवन पथ निकालें, एक वाक्य में विषय लिखें और एक वाक्य में छाया पक्ष। दोनों सच हैं।",
+  "content_mr": "## पद्धत\n\nजन्मतारखेतील सर्व अंक बेरजा करा आणि बेरीज एक अंकापर्यंत कमी करा. एक अंक राहेपर्यंत बेरजा करत राहा — **११, २२ किंवा ३३** सोडून, हे मास्टर अंक आहेत.\n\nउदाहरण: १४ मार्च १९९२ → १+४+०+३+१+९+९+२ = २९ → २+९ = **११**.\n\n## अंक वाचणे\n\nजीवन मार्ग वाट सांगतो, गंतव्य नाही. **७** अभ्यासासाठी आणि प्रश्नांसाठी; **४** टिकाऊ गोष्ट बांधण्यासाठी; **११** कडे अंतर्ज्ञान आहे जे सांभाळायला शिकावे लागते.\n\n- ११, २२, ३३ अजून कमी करू नका.\n- अंक विषय म्हणून वाचा, निर्णय नाही. प्रत्येक मार्गाला कठीण बाजू असते.\n\n**हे करा:** तुमचा जीवन मार्ग काढा, विषय एका वाक्यात आणि सावलीची बाजू दुसऱ्या वाक्यात लिहा. दोन्ही खरे आहेत."
+}

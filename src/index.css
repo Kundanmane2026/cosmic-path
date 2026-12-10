@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 246 44% 5%;
+    --foreground: 42 28% 93%;
+    --card: 246 34% 8%;
+    --primary: 42 68% 64%;
+    --primary-foreground: 246 44% 6%;
+    --secondary: 248 24% 15%;
+    --muted: 246 22% 13%;
+    --muted-foreground: 244 16% 75%;
+    --accent: 258 62% 74%;
+    --destructive: 356 74% 68%;
+    --border: 245 24% 22%;
+    --font-heading: "Cormorant Garamond", "Tiro Devanagari Hindi", Georgia, serif;
+    --font-body: "Manrope", "Tiro Devanagari Hindi", ui-sans-serif, system-ui, sans-serif;
+    --font-symbol: "Noto Sans Symbols", "Segoe UI Symbol", sans-serif;
+  }
+
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; color-scheme: dark; -webkit-text-size-adjust: 100%; }
+
+  body {
+    @apply bg-background text-foreground font-body text-base antialiased;
+    background-image:
+      radial-gradient(1100px 620px at 78% -8%, hsl(258 62% 40% / 0.28), transparent 70%),
+      radial-gradient(900px 520px at 6% 4%, hsl(42 68% 50% / 0.12), transparent 68%);
+    background-repeat: no-repeat;
+  }
+
+  ::selection { background: hsl(var(--primary) / 0.28); }
+  :focus-visible { outline: 2px solid hsl(var(--primary)); outline-offset: 2px; border-radius: 4px; }
+
+  /* Letter-spacing breaks the headline that joins Devanagari letters, so it is off in Hindi and Marathi. */
+  html:lang(hi) *, html:lang(mr) * { letter-spacing: normal !important; }
+  html:lang(hi) .font-heading, html:lang(mr) .font-heading { line-height: 1.35; }
+}
+
+@layer components {
+  .panel {
+    background: linear-gradient(160deg, hsl(246 34% 10% / 0.94), hsl(246 40% 7% / 0.9));
+    @apply border border-border;
+  }
+  .eyebrow { @apply text-xs uppercase tracking-[0.2em] text-primary; }
+  .label { @apply text-xs uppercase tracking-[0.14em] text-muted-foreground; }
+
+  .btn { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-5 py-2 text-sm font-medium transition-colors disabled:opacity-50; }
+  .btn-primary { @apply btn bg-primary text-primary-foreground hover:bg-primary/90; }
+  .btn-outline { @apply btn border border-border text-foreground hover:border-primary/60 hover:text-primary; }
+
+  .field { @apply mt-1.5 block h-12 w-full min-w-0 rounded-xl border border-border bg-background/70 px-3.5 text-base text-foreground placeholder:text-muted-foreground/70 focus:border-primary/70 focus:outline-none focus:ring-1 focus:ring-primary/70; }
+  select.field { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%23b8b4d0' stroke-width='1.6'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 0.9rem center; background-size: 0.7rem; padding-right: 2.1rem; }
+  textarea.field { @apply h-auto py-3 leading-relaxed; }
+
+  .data-table { @apply w-full border-collapse text-left text-sm; }
+  .data-table th { @apply whitespace-nowrap border-b border-border px-3 py-2.5 text-xs font-medium text-muted-foreground; }
+  .data-table td { @apply whitespace-nowrap border-b border-border/50 px-3 py-2.5; }
+  .data-table tr:last-child td { @apply border-b-0; }
+}
+
+@layer utilities {
+  .gold-text {
+    background: linear-gradient(100deg, hsl(42 78% 74%), hsl(36 62% 58%) 45%, hsl(42 80% 82%));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    padding-bottom: 0.12em;
+  }
+  .hairline { background: linear-gradient(90deg, transparent, hsl(42 68% 64% / 0.45), transparent); height: 1px; }
+  .animate-fade-up { animation: cp-fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .animate-float { animation: cp-float 9s ease-in-out infinite; }
+  .animate-twinkle { animation: cp-twinkle 4.5s ease-in-out infinite; }
+
+  .prose-lesson { @apply text-[17px] leading-[1.8] text-foreground/90; }
+  .prose-lesson h2 { @apply mb-3 mt-9 font-heading text-[1.7rem] font-medium leading-snug text-foreground; }
+  .prose-lesson h3 { @apply mb-2 mt-7 font-heading text-[1.35rem] font-medium text-foreground; }
+  .prose-lesson > :first-child { @apply mt-0; }
+  .prose-lesson p { @apply mb-4; }
+  .prose-lesson strong { @apply font-semibold text-primary; }
+  .prose-lesson ul, .prose-lesson ol { @apply mb-5 space-y-2 pl-6; }
+  .prose-lesson ul > li { @apply list-disc marker:text-primary/70; }
+  .prose-lesson ol > li { @apply list-decimal marker:text-primary/80; }
+  .prose-lesson blockquote { @apply mb-4 border-l-2 border-primary/40 pl-4 text-muted-foreground; }
+}
+
+@keyframes cp-fade-up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes cp-float { 0%, 100% { transform: none; } 50% { transform: translateY(-14px) rotate(1.5deg); } }
+@keyframes cp-twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.9; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-fade-up, .animate-float, .animate-twinkle { animation: none; }
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "jyotish-basics",
+  "module": "vedic",
+  "level": 3,
+  "order": 2.0,
+  "minutes": 20,
+  "title_en": "Jyotish Basics: Rashi, Bhava, Nakshatra",
+  "title_hi": "ज्योतिष मूल: राशि, भाव, नक्षत्र",
+  "title_mr": "ज्योतिष मूल: राशी, भाव, नक्षत्र",
+  "summary_en": "Rashi, bhava and nakshatra: the three pillars of Vedic chart reading, plus dashas.",
+  "summary_hi": "राशि, भाव और नक्षत्र: वैदिक कुंडली के तीन स्तंभ, और दशाएँ।",
+  "summary_mr": "राशी, भाव आणि नक्षत्र: वैदिक कुंडलीचे तीन स्तंभ, आणि दशा.",
+  "content_en": "## A different sky\n\nJyotish uses the **sidereal** zodiac, which is offset from the tropical one by about 24° today. That is why your Vedic Sun sign is often one sign earlier than your Western one. Neither is wrong; they measure differently.\n\n## Three pillars\n\n- **Rashi** — the sign a planet occupies, the field.\n- **Bhava** — the house, the area of life.\n- **Nakshatra** — one of 27 lunar mansions, 13°20' each. This is where Jyotish gets its detail.\n\n## Dashas\n\nA dasha is a planetary period. Life is read in chapters: a Saturn dasha brings weight and responsibility, a Jupiter dasha expansion. Beginners should learn to name the current dasha before reading anything else.\n\n**Try this:** find your Moon nakshatra. Write its ruling planet and one quality it is said to give.",
+  "content_hi": "## दूसरा आकाश\n\nज्योतिष **निरयन** राशिचक्र प्रयोग करता है, जो आज सायन से लगभग 24° आगे-पीछे है। इसलिए वैदिक सूर्य राशि प्रायः पाश्चात्य से एक पहले होती है।\n\n## तीन स्तंभ\n\n- **राशि** — ग्रह का क्षेत्र।\n- **भाव** — जीवन का क्षेत्र।\n- **नक्षत्र** — 27 नक्षत्र, प्रत्येक 13°20'। यहीं विस्तार है।\n\n## दशाएँ\n\nदशा ग्रह की अवधि है। जीवन अध्यायों में पढ़ा जाता है: शनि दशा भार और ज़िम्मेदारी, गुरु दशा विस्तार। पहले वर्तमान दशा का नाम जानें।\n\n**यह करें:** अपना चंद्र नक्षत्र खोजें, उसका स्वामी ग्रह और एक गुण लिखें।",
+  "content_mr": "## वेगळं आकाश\n\nज्योतिष **निरयन** राशिचक्र वापरते, जे आज सायनपेक्षा सुमारे २४° वेगळे आहे. म्हणूनच वैदिक सूर्यराशी पाश्चात्यापेक्षा एक आधी असते.\n\n## तीन स्तंभ\n\n- **राशी** — ग्रहाचे क्षेत्र.\n- **भाव** — आयुष्याचे क्षेत्र.\n- **नक्षत्र** — २७ नक्षत्रे, प्रत्येकी १३°२०'. इथेच तपशील आहे.\n\n## दशा\n\nदशा म्हणजे ग्रहाचा कालावधी. आयुष्य अध्यायांत वाचले जाते: शनी दशा ओझे आणि जबाबदारी, गुरु दशा विस्तार. आधी सध्याच्या दशेचे नाव जाणून घ्या.\n\n**हे करा:** तुमचे चंद्र नक्षत्र शोधा, त्याचा स्वामी ग्रह आणि एक गुण लिहा."
+}
