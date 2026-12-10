@@ -1,0 +1,1 @@
+import{u as t,j as o,P as s,L as e}from"./index-Bf4O3JuD.js";function r(){const{t:n}=t();return o.jsxs(o.Fragment,{children:[o.jsx(s,{title:n("common.notFound")}),o.jsx(e,{to:"/",className:"btn-primary",children:n("common.goHome")})]})}export{r as default};
